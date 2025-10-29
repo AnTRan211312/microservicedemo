@@ -1,0 +1,15 @@
+com\TranAn\order_service\model\Order.class
+com\TranAn\order_service\dto\InventoryResponse.class
+com\TranAn\order_service\event\OrderPlacedEvent.class
+com\TranAn\order_service\config\OpenApiConfig.class
+com\TranAn\order_service\dto\OrderLineItemsDto.class
+com\TranAn\order_service\model\OrderLineItems.class
+com\TranAn\order_service\dto\InventoryResponse$InventoryResponseBuilder.class
+com\TranAn\order_service\listener\OrderPlacedEventListener.class
+com\TranAn\order_service\OrderServiceApplication.class
+com\TranAn\order_service\config\ManualConfiguration.class
+com\TranAn\order_service\config\RestTemplateConfig.class
+com\TranAn\order_service\dto\OrderRequest.class
+com\TranAn\order_service\controller\OrderController.class
+com\TranAn\order_service\repository\OrderRepository.class
+com\TranAn\order_service\service\OrderService.class

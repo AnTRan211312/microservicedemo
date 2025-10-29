@@ -1,0 +1,3 @@
+com\TranAn\api_gateway\routes\Routes.class
+com\TranAn\api_gateway\config\SecurityConfig.class
+com\TranAn\api_gateway\ApiGatewayApplication.class

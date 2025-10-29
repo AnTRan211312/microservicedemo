@@ -1,0 +1,3 @@
+com\TranAn\notification_service\NotificationServiceApplication.class
+com\TranAn\notification_service\config\ManualConfiguration.class
+com\TranAn\notification_service\event\OrderPlacedEvent.class

@@ -1,0 +1,11 @@
+com\TranAn\product_service\dto\ProductRequest.class
+com\TranAn\product_service\dto\ProductResponse$ProductResponseBuilder.class
+com\TranAn\product_service\controller\ProductController.class
+com\TranAn\product_service\model\Product$ProductBuilder.class
+com\TranAn\product_service\dto\ProductResponse.class
+com\TranAn\product_service\repository\ProductRepository.class
+com\TranAn\product_service\dto\ProductRequest$ProductRequestBuilder.class
+com\TranAn\product_service\ProductServiceApplication.class
+com\TranAn\product_service\config\OpenApiConfig.class
+com\TranAn\product_service\service\ProductService.class
+com\TranAn\product_service\model\Product.class

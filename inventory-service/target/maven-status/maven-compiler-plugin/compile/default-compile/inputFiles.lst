@@ -1,0 +1,7 @@
+D:\microservice-2\inventory-service\src\main\java\com\TranAn\inventory_service\config\OpenApiConfig.java
+D:\microservice-2\inventory-service\src\main\java\com\TranAn\inventory_service\controller\InventoryController.java
+D:\microservice-2\inventory-service\src\main\java\com\TranAn\inventory_service\dto\InventoryResponse.java
+D:\microservice-2\inventory-service\src\main\java\com\TranAn\inventory_service\InventoryServiceApplication.java
+D:\microservice-2\inventory-service\src\main\java\com\TranAn\inventory_service\model\Inventory.java
+D:\microservice-2\inventory-service\src\main\java\com\TranAn\inventory_service\repository\InventoryRepository.java
+D:\microservice-2\inventory-service\src\main\java\com\TranAn\inventory_service\service\InventoryService.java

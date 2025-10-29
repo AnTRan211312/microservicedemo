@@ -12,7 +12,7 @@ import org.springframework.stereotype.Component;
 @Component
 @RequiredArgsConstructor
 @Slf4j
-public class OrderPlacedEventListener { // Sửa tên class (typo)
+public class OrderPlacedEventListener {
     private final KafkaTemplate<String, OrderPlacedEvent> kafkaTemplate;
     private final ObservationRegistry observationRegistry;
 

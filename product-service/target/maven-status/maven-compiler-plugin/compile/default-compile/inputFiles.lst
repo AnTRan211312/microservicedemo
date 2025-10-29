@@ -1,0 +1,8 @@
+D:\microservice-2\product-service\src\main\java\com\TranAn\product_service\config\OpenApiConfig.java
+D:\microservice-2\product-service\src\main\java\com\TranAn\product_service\controller\ProductController.java
+D:\microservice-2\product-service\src\main\java\com\TranAn\product_service\dto\ProductRequest.java
+D:\microservice-2\product-service\src\main\java\com\TranAn\product_service\dto\ProductResponse.java
+D:\microservice-2\product-service\src\main\java\com\TranAn\product_service\model\Product.java
+D:\microservice-2\product-service\src\main\java\com\TranAn\product_service\ProductServiceApplication.java
+D:\microservice-2\product-service\src\main\java\com\TranAn\product_service\repository\ProductRepository.java
+D:\microservice-2\product-service\src\main\java\com\TranAn\product_service\service\ProductService.java
